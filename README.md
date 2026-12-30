@@ -1,14 +1,10 @@
-# 💼 Services Revenue Analytics Dashboard
+# Services Revenue Analytics Dashboard
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-Service_Analytics-blue?style=for-the-badge)
-![Power Query](https://img.shields.io/badge/Power_Query-ETL-green?style=for-the-badge)
-![Author](https://img.shields.io/badge/Author-Ahmed_Mohamed-cyan?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
+**Tools:** Power BI, DAX, Power Query
 
 ---
 
-## 📌 Executive Summary
+## Executive Summary
 
 The **Services Revenue Analytics Dashboard** is a specialized Business Intelligence tool developed in **Power BI** for multi-branch service organizations. It provides comprehensive visibility into revenue streams, total service volume delivered, billable operational hours, active client accounts, branch efficiency, regional variance, and department-level revenue performance.
 
@@ -16,18 +12,18 @@ By structuring raw client service transactions and branch lookup tables into a c
 
 ---
 
-## 🖼️ Visual Preview & Media Assets
+## Visual Preview & Media Assets
 
-### 📊 Interactive Dashboard Snapshot
+### Interactive Dashboard Snapshot
 ![Services Revenue Analytics Dashboard](dashboard.png)
 
-### 📄 Executive PDF Report & Video Demonstration
-- 📄 **[Download / View PDF Executive Report](report.pdf)** - Full analytical documentation and branch breakdowns.
-- 🎥 **[Watch MP4 Video Demo Walkthrough](demo.mp4)** - Interactive video walkthrough illustrating service filtering and branch performance.
+### Executive PDF Report & Video Demonstration
+- **[Download / View PDF Executive Report](report.pdf)** - Full analytical documentation and branch breakdowns.
+- **[Watch MP4 Video Demo Walkthrough](demo.mp4)** - Interactive video walkthrough illustrating service filtering and branch performance.
 
 ---
 
-## 🎯 Business Problem & Core Objectives
+## Business Problem & Core Objectives
 
 Service businesses face distinct analytical challenges compared to traditional product retail:
 1. **Client Value Identification**: Which client accounts contribute the highest share of total revenue versus total operational service hours?
@@ -36,23 +32,23 @@ Service businesses face distinct analytical challenges compared to traditional p
 
 ---
 
-## 🏗️ Data Architecture & Star Schema Model
+## Data Architecture & Star Schema Model
 
 The dataset consists of `Services_data`, `Branch_data`, and a dedicated `Dim_Calendar` table modeled in **Power Query**:
 
 ```
-                       ┌──────────────────────┐
-                       │     Dim_Calendar     │
-                       └──────────┬───────────┘
-                                  │ (1:N)
- ┌─────────────────┐   (1:N)   ┌──┴───────────┐   (N:1)   ┌─────────────────┐
- │   Dim_Branch    ├──────────►│ Fact_Services│◄──────────┤   Dim_Client    │
- └─────────────────┘           └──────────────┘           └─────────────────┘
+┌──────────────────────┐
+│ Dim_Calendar │
+└──────────┬───────────┘
+│ (1:N)
+┌─────────────────┐ (1:N) ┌──┴───────────┐ (N:1) ┌─────────────────┐
+│ Dim_Branch ├──────────►│ Fact_Services│◄──────────┤ Dim_Client │
+└─────────────────┘ └──────────────┘ └─────────────────┘
 ```
 
 ---
 
-## 📐 Key DAX Measures
+## Key DAX Measures
 
 ```dax
 // 1. Total Service Revenue
@@ -79,23 +75,23 @@ Avg Hourly Revenue = DIVIDE([Total Revenue], [Total Hours], 0)
 
 ---
 
-## 📈 Dashboard Structure & Analytical Views
+## Dashboard Structure & Analytical Views
 
 1. **Executive Overview Page**:
-   - Macro KPIs: Total Revenue, Total Services, Operational Hours, Active Clients, Avg Revenue/Service.
-   - Monthly and quarterly revenue trajectory with department contribution charts.
+- Macro KPIs: Total Revenue, Total Services, Operational Hours, Active Clients, Avg Revenue/Service.
+- Monthly and quarterly revenue trajectory with department contribution charts.
 
 2. **Branch & Service Performance Page**:
-   - Regional branch rankings by revenue volume and average hourly yield.
-   - Breakdown of service hours vs. revenue generated across distinct service categories.
+- Regional branch rankings by revenue volume and average hourly yield.
+- Breakdown of service hours vs. revenue generated across distinct service categories.
 
 3. **Client Concentration & Detail Analysis Page**:
-   - Top 10 Client accounts by overall revenue contribution.
-   - Detailed client ledger matrix with search, category filtering, and export capabilities.
+- Top 10 Client accounts by overall revenue contribution.
+- Detailed client ledger matrix with search, category filtering, and export capabilities.
 
 ---
 
-## 💡 Key Business Recommendations
+## Key Business Recommendations
 
 - **Client Portfolio Optimization**: Focus client success teams on expanding contracts with high average revenue per client.
 - **Resource Allocation**: Reassign billable staff from low-yielding service lines to departments with superior average hourly rates.
@@ -103,22 +99,22 @@ Avg Hourly Revenue = DIVIDE([Total Revenue], [Total Hours], 0)
 
 ---
 
-## 🛠️ How to Open & Run
+## How to Open & Run
 
 1. Clone this repository:
-   ```bash
-   git clone https://github.com/albashmohandisahmed/services-revenue-analytics-dashboard.git
-   ```
+```bash
+git clone https://github.com/albashmohandisahmed/services-revenue-analytics-dashboard.git
+```
 2. Open `dashboard.png` or `report.pdf` to inspect the visualization layouts.
 3. Review `demo.mp4` for a full video walkthrough.
 
 ---
 
-## 👨‍💻 Author & Contact
+## Author & Contact
 
 **Ahmed Mohamed Abd El Hamid**  
 *Data Analyst | Business Intelligence Analyst*  
-📍 Cairo, Egypt  
-📧 **Email**: [albashmohandisahmed@gmail.com](mailto:albashmohandisahmed@gmail.com)  
-🔗 **LinkedIn**: [linkedin.com/in/ahmed-mohamed-abd-el-hamid-ali](https://linkedin.com/in/ahmed-mohamed-abd-el-hamid-ali)  
-🐙 **GitHub**: [github.com/albashmohandisahmed](https://github.com/albashmohandisahmed)
+Cairo, Egypt  
+- **Email:** [albashmohandisahmed@gmail.com](mailto:albashmohandisahmed@gmail.com)
+- **LinkedIn:** [linkedin.com/in/ahmed-mohamed-abd-el-hamid-ali](https://linkedin.com/in/ahmed-mohamed-abd-el-hamid-ali)
+- **GitHub:** [github.com/albashmohandisahmed](https://github.com/albashmohandisahmed)
